@@ -108,7 +108,7 @@ Inside the **_/waybar_** directory, I have added 3 directories. One for storing 
 - Here is the file structure for it:
 ```bash
 .config/waybar
-            ├── config
+            ├── config -> ~/.config/waybar/configs/full-top
             │
             ├── configs
             │   ├── bar-left
@@ -141,7 +141,7 @@ Inside the **_/waybar_** directory, I have added 3 directories. One for storing 
             │   ├── reflection-top.css
             │   ├── skew-left.css
             │   └── theme.css
-            └── style.css
+            └── style.css -> ~/.config/waybar/style/full-top.css
 
 ```
 
