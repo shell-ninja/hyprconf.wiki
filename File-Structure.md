@@ -25,6 +25,33 @@ The **_/fish_** directory stores all the config, aliases, functions and starship
 ## Hypr
 
 The **_/hypr_** directory contains mainly the **Hyprland** config files, custom **Scripts** for the entire setup, some **Icons** and the **Wallpapers**.
+- Here is the structure:
+```bash
+.config/hypr/
+          ├── configs/
+          │     ├── animation.conf
+          │     ├── colors.conf
+          │     ├── configs.conf
+          │     ├── decoration.conf
+          │     ├── environment.conf
+          │     ├── exec.conf
+          │     ├── keybinds.conf
+          │     ├── keybinds.conf.backup
+          │     ├── monitor.conf
+          │     ├── settings.conf
+          │     ├── wrules.conf
+          │     └── wrules.conf.backup
+          ├── hypridle.conf
+          ├── hyprland.conf
+          ├── hyprlock.conf  -> ~/.config/hypr/lockscreens/hyprlock-1.conf
+          ├── hyprpaper.conf
+          ├── icons/
+          ├── lockscreens/
+          ├── pyprland.toml
+          ├── scripts/
+          ├── sounds/
+          └── Wallpaper/
+```
 
 ## Kitty
 
@@ -33,10 +60,90 @@ This directory mainly has the kitty.conf and color-kitty.conf files which are th
 ## Rofi
 
 Rofi is the app launcher for the configuration. Inside **_/rofi_** directory, there are the **assets** directory containing the menu preview png images, **menu** directory contains the Menu themes, **power_option** directory has 2 Power Menu theme files, **themes** dir mainly contains all the other rofi launchers files, such as the clipboard manager, emoji selector, wallpaper selector, waybar layout selector and etc.
+- Here is the structure for Rofi
+```bash
+.config/rofi/
+          ├── assets/
+          │   ├── style-1.png
+          │   ├── style-2.png
+          │   ├── style-3.png
+          │   ├── style-4.png
+          │   └── style-5.png
+          ├── menu/
+          │   ├── menu.rasi
+          │   ├── style-1.rasi
+          │   ├── style-2.rasi
+          │   ├── style-3.rasi
+          │   ├── style-4.rasi
+          │   └── style-5.rasi
+          │
+          ├── power_option/
+          │   ├── fullscreen.rasi
+          │   └── small.rasi
+          │
+          ├── rofi-confirm.rasi
+          ├── rofi-vars.rasi
+          │
+          └── themes/
+              ├── README.md
+              ├── rofi-clipboard.rasi
+              ├── rofi-colors.rasi
+              ├── rofi-edit-dots.rasi
+              ├── rofi-emoji.rasi
+              ├── rofi-hyprlock-theme.rasi
+              ├── rofi-keybinds.rasi
+              ├── rofi-powertheme.rasi
+              ├── rofi-screenshots.rasi
+              ├── rofi-select_theme.rasi
+              ├── rofi-wall-2.rasi
+              ├── rofi-wall-engine.rasi
+              ├── rofi-wall.rasi
+              ├── rofi-waybar.rasi
+              └── rofi-window.rasi
+```
 
 ## Waybar
 
 Inside the **_/waybar_** directory, I have added 3 directories. One for storing all the layout configs, one for storing the modules, and one for the style (css) files. The selected layout and the style file is linked as the config and style.css inside the **_/waybar_** directory.
+- Here is the file structure for it:
+```bash
+.config/waybar
+            ├── config
+            │
+            ├── configs
+            │   ├── bar-left
+            │   ├── catppuccin-top
+            │   ├── colorful-bottom
+            │   ├── dual-tone-top
+            │   ├── fancy-top
+            │   ├── full-top
+            │   ├── reflection-top
+            │   └── skew-left
+            │
+            ├── modules
+            │   ├── modules-catppuccin.jsonc
+            │   ├── modules-custom.jsonc
+            │   ├── modules-dual-tone.jsonc
+            │   ├── modules-groups.jsonc
+            │   ├── modules-main.jsonc
+            │   └── modules-virt.jsonc
+            │
+            ├── README.md
+            │
+            ├── style
+            │   ├── bar-left.css
+            │   ├── catppuccin-top.css
+            │   ├── colorful-bottom.css
+            │   ├── dual-tone-top.css
+            │   ├── fancy-top.css
+            │   ├── full-top.css
+            │   ├── mocha.css
+            │   ├── reflection-top.css
+            │   ├── skew-left.css
+            │   └── theme.css
+            └── style.css
+
+```
 
 ## Yazi
 
