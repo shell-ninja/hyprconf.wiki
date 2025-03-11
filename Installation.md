@@ -1,4 +1,4 @@
-## Installation
+## Setup
 
 To setup, follow these steps:
 
