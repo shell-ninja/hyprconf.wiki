@@ -1,5 +1,3 @@
-# Configuring dotfiles.
-
 Before editing/configuring the config files, have a look at the [File Structures](https://github.com/shell-ninja/hyprconf/wiki/File-Structure). It will be easier to find your preferred file to edit. Although I will now discuss on this topic.
 
 ## Hyprland
