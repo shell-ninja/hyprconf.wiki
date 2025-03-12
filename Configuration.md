@@ -10,6 +10,7 @@ From here, you will be able to change settings automatically. If you want to man
 
 ### Scripts
 Script files are in the `~/.config/hypr/scripts` directory. Just visit here to configure the scripts.
+<br>
 
 ## Kitty
 
