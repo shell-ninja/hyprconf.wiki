@@ -5,8 +5,8 @@ Before editing/configuring the config files, have a look at the [File Structures
 ### Configs
 All the config files for **Hyprland** stored inside the `~/.config/hypr/configs/` directory. Visit here to play with the config files. <br>
 Well it is easy to change **Hyprland** settings like _Border Size_, _Rounding_, _Blur_, _Shadow_, _Opacity_. Just press `Super + S` and a popup will appear which will ask you to choose settings to change. Here is the image
-![screenshot_250312_204117](https://github.com/user-attachments/assets/aece626f-9668-42fc-bdcb-3ed5b67ea3dd)
-From here, you will be able to change settings automatically. If you want to manually config, then visit to the mentioned directory.
+![screenshot_250312_204117](https://github.com/user-attachments/assets/aece626f-9668-42fc-bdcb-3ed5b67ea3dd) <br>
+From here, you will be able to change settings automatically. <br> If you want to manually config, then visit to the mentioned directory.
 
 ### Scripts
 Script files are in the `~/.config/hypr/scripts` directory. Just visit here to configure the scripts.
