@@ -10,6 +10,9 @@ From here, you will be able to change settings automatically. <br> If you want t
 
 ### Scripts
 Script files are in the `~/.config/hypr/scripts` directory. Just visit here to configure the scripts.
+
+### Wallpapers
+Add your favorite wallpapers inside the `~/.config/hypr/Wallpaper/` directory.
 <br>
 
 ## Kitty
