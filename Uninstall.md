@@ -1,17 +1,18 @@
-To uninstall hyprconf configuration, just press `Super ALT U`. It will open kitty and start the uninstallation process.
+# Note
+* To uninstall hyprconf configuration, just press **`Super ALT U`**. It will open kitty and start the uninstallation process.
+* It won't remove the packages. It will remove only the dotfiles. Removing packages might create system crash. You can remove them manually.
+<br>
 
-Note: It won't remove the packages. It will remove only the dotfiles. Removing packages might create system crash. You can remove them manually.
-
-## Packages
+# Packages
 
 ## 🧩 System & Core Utilities
 
-| Package                | Purpose / Functionality                                       |
-|------------------------|---------------------------------------------------------------|
+| Package                | Purpose / Functionality                                      |
+|------------------------|--------------------------------------------------------------|
 | networkmanager         | Backend daemon to manage networking                          |
 | network-manager-applet | GUI applet for managing network connections                  |
 | gvfs                   | Virtual filesystem support                                   |
-| gvfs-mtp               | MTP (Android) device support for gvfs                       |
+| gvfs-mtp               | MTP (Android) device support for gvfs                        |
 | ntfs-3g                | NTFS filesystem support                                      |
 | pciutils               | CLI tools to list and query PCI devices                      |
 | os-prober              | Detect other OSes during GRUB install                        |
@@ -24,8 +25,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 🖥️ Terminal & CLI Tools
 
-| Package          | Purpose / Functionality                                      |
-|------------------|--------------------------------------------------------------|
+| Package          | Purpose / Functionality                                     |
+|------------------|-------------------------------------------------------------|
 | btop             | Resource monitor with a nice TUI                            |
 | tty-clock        | Terminal clock display                                      |
 | curl             | Command-line tool to transfer data from URLs                |
@@ -43,8 +44,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 🖱️ Desktop & Appearance
 
-| Package             | Purpose / Functionality                                       |
-|---------------------|---------------------------------------------------------------|
+| Package             | Purpose / Functionality                                      |
+|---------------------|--------------------------------------------------------------|
 | lxappearance        | GTK theme and appearance selector                            |
 | kvantum             | SVG-based Qt theming engine                                  |
 | kvantum-qt5         | Qt5 version of Kvantum                                       |
@@ -62,8 +63,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 🧠 Hyprland Suite
 
-| Package              | Purpose / Functionality                                     |
-|----------------------|-------------------------------------------------------------|
+| Package              | Purpose / Functionality                                    |
+|----------------------|------------------------------------------------------------|
 | hyprland             | Wayland dynamic tiling window manager                      |
 | hyprlock             | Lock screen utility for Hyprland                           |
 | hyprpaper            | Wallpaper daemon for Hyprland                              |
@@ -83,8 +84,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 🎨 Theming & Image Tools
 
-| Package           | Purpose / Functionality                                        |
-|-------------------|----------------------------------------------------------------|
+| Package           | Purpose / Functionality                                       |
+|-------------------|---------------------------------------------------------------|
 | python-pywal      | Generate colorschemes from images                             |
 | imagemagick       | Command-line image editing/manipulation                       |
 | eog               | Eye of GNOME image viewer                                     |
@@ -96,8 +97,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 📁 File Management
 
-| Package                 | Purpose / Functionality                                 |
-|-------------------------|---------------------------------------------------------|
+| Package                 | Purpose / Functionality                                |
+|-------------------------|--------------------------------------------------------|
 | thunar                  | Lightweight file manager                               |
 | thunar-volman           | Volume manager plugin for Thunar                       |
 | tumbler                 | Thumbnail generator daemon                             |
@@ -108,8 +109,8 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 
 ## 🔊 Audio & Visual
 
-| Package       | Purpose / Functionality                                |
-|----------------|--------------------------------------------------------|
+| Package       | Purpose / Functionality                               |
+|----------------|------------------------------------------------------|
 | cava          | Console-based audio visualizer                        |
 | pavucontrol   | GUI volume control for PulseAudio                     |
 
@@ -118,6 +119,6 @@ Note: It won't remove the packages. It will remove only the dotfiles. Removing p
 ## 🌐 Development Tools
 
 | Package     | Purpose / Functionality                                |
-|-------------|----------------------------------------------------------|
+|-------------|--------------------------------------------------------|
 | nodejs      | JavaScript runtime environment                         |
 | npm         | Node.js package manager                                |
