@@ -42,6 +42,15 @@
 
 ---
 
+### 📝 Text Editors
+
+| Package          | Purpose / Functionality                                     |
+|------------------|-------------------------------------------------------------|
+| neovim           | Terminal-based, highly configurable text editor             |
+| VS Code (if installed)  | GUI-based IDE with extensions support                       |
+
+---
+
 ### 🖱️ Desktop & Appearance
 
 | Package             | Purpose / Functionality                                      |
