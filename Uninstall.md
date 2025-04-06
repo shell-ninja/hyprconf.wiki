@@ -3,9 +3,9 @@
 * It won't remove the packages. It will remove only the dotfiles. Removing packages might create system crash. You can remove them manually.
 <br>
 
-# Packages
+## Packages
 
-## 🧩 System & Core Utilities
+### 🧩 System & Core Utilities
 
 | Package                | Purpose / Functionality                                      |
 |------------------------|--------------------------------------------------------------|
@@ -23,7 +23,7 @@
 
 ---
 
-## 🖥️ Terminal & CLI Tools
+### 🖥️ Terminal & CLI Tools
 
 | Package          | Purpose / Functionality                                     |
 |------------------|-------------------------------------------------------------|
@@ -42,7 +42,7 @@
 
 ---
 
-## 🖱️ Desktop & Appearance
+### 🖱️ Desktop & Appearance
 
 | Package             | Purpose / Functionality                                      |
 |---------------------|--------------------------------------------------------------|
@@ -61,7 +61,7 @@
 
 ---
 
-## 🧠 Hyprland Suite
+### 🧠 Hyprland Suite
 
 | Package              | Purpose / Functionality                                    |
 |----------------------|------------------------------------------------------------|
@@ -82,7 +82,7 @@
 
 ---
 
-## 🎨 Theming & Image Tools
+### 🎨 Theming & Image Tools
 
 | Package           | Purpose / Functionality                                       |
 |-------------------|---------------------------------------------------------------|
@@ -95,7 +95,7 @@
 
 ---
 
-## 📁 File Management
+### 📁 File Management
 
 | Package                 | Purpose / Functionality                                |
 |-------------------------|--------------------------------------------------------|
@@ -107,7 +107,7 @@
 
 ---
 
-## 🔊 Audio & Visual
+### 🔊 Audio & Visual
 
 | Package       | Purpose / Functionality                               |
 |----------------|------------------------------------------------------|
@@ -116,7 +116,7 @@
 
 ---
 
-## 🌐 Development Tools
+### 🌐 Development Tools
 
 | Package     | Purpose / Functionality                                |
 |-------------|--------------------------------------------------------|
