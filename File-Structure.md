@@ -4,7 +4,7 @@
 
 All configuration files are stored inside the `~/.config/` directory. Below is a breakdown of the key directories and their purposes:
 
-- `dunst/` - Notification daemon settings for Dunst.
+- `swaync/` - Notification daemon settings for Swaync.
 - `fish/` - Configurations for the Fish shell, including aliases and functions.
 - `hypr/` - Configuration files for Hyprland, including window management, keybindings, and appearance settings.
 - `kitty/` - Configurations for the Kitty terminal emulator.
@@ -14,9 +14,9 @@ All configuration files are stored inside the `~/.config/` directory. Below is a
 
 These directories collectively define the look, feel, and functionality of your Hyprland setup, ensuring a cohesive and efficient workflow.
 
-## Dunst
+## Swaync
 
-Inside the `~/.config/dunst/` directory, there is a file **_dunstrc_** which is the config file for dunst. Also there is a **_/icons_** directory, stored icons for the brightness control and volume.
+Inside the `~/.config/swaync/` directory, there are files for configuring swaync. Also there is a **_/icons_** directory, stored icons for the brightness control and volume.
 
 ## Fish
 
@@ -148,3 +148,9 @@ Inside the **_/waybar_** directory, I have added 3 directories. One for storing 
 ## Yazi
 
 The **_/yazi_** directory has keymaps.toml, theme.toml and yazi.toml itself.
+
+_____________________________________________
+
+## Fastfetch
+
+the **_/fastfetch_** directory is in the `~/.locah/share/` directory. Here you will find sub-directories for presets/ images. Just explore it.
