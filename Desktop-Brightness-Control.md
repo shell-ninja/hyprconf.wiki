@@ -5,7 +5,7 @@ If you Copy only the dotfiles, you need to follow some steps to achieve this fea
 
 ## packages
 
-You'll require `ddcutil` package for it. Just install this package using your package manager.
+You'll require **_ddcutil_** package for it. Just install this package using your package manager.
 - For Arch and Arch based distros:
 ```bash
 sudo pacman -S ddcutil
@@ -31,5 +31,5 @@ ddcutil detect
 
 ## Script
 
-Now update the hyprconf dotfiles in your system. Press `Mod + CTRL + U` and continue the process. <br>
-If you have made any changes to the dotfiles and don't want to perform a full update, just copy [this](https://github.com/shell-ninja/hyprconf/blob/main/config/hypr/scripts/brightness.sh) into your `~/.config/hypr/scripts/brightness.sh` script.
+Now update the hyprconf dotfiles in your system. Press **Super + CTRL + U** and continue the process. <br>
+If you have made any changes to the dotfiles and don't want to perform a full update, just copy [this](https://github.com/shell-ninja/hyprconf/blob/main/config/hypr/scripts/brightness.sh) into your _~/.config/hypr/scripts/brightness.sh_ script.
