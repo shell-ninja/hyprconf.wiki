@@ -1,6 +1,6 @@
 # Note
 * To uninstall hyprconf configuration, just press **`Super ALT U`**. It will open kitty and start the uninstallation process.
-* It won't remove the packages. It will remove only the dotfiles. Removing packages might create system crash. You can remove them manually.
+* It will remove only hyprland packages and dotfiles. Removing other packages might create system crash. You can remove them manually.
 <br>
 
 ## Packages
