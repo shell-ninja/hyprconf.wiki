@@ -20,7 +20,7 @@ The setup script will automatically copy the necessary directories in your `~/.c
 
 For a visual guide on the installation process, you can watch the following video:
 
-[![Hyprconf Installation Guide](https://img.youtube.com/vi/0IQ4RehT6iQ/0.jpg)](https://youtu.be/0IQ4RehT6iQ)
+[![Hyprconf Installation Guide](https://i9.ytimg.com/vi/EIIwLshV250/mqdefault.jpg?v=68237743&sqp=CICi3MMG&rs=AOn4CLAW8y8rnop7oJXFABxla_4v4LwMeg)](https://youtu.be/EIIwLshV250)
 
 ## Update
 
