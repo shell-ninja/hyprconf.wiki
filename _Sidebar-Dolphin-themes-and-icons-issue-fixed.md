@@ -1,1 +1,0 @@
-# Fix issue with Dolphin file manager themes and icons in Hyprland
